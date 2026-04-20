@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hub Videos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #4a2020;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        .header {
+            background-color: #6b2c2c;
+            border-bottom: 2px solid #8b0000;
+            padding: 24px;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .logo {
+            width: 64px;
+            height: 64px;
+            background-color: #8b0000;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .site-title {
+            font-size: 36px;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* Banner Ad */
+        .top-banner {
+            background-color: #3a1515;
+            border-bottom: 1px solid #8b0000;
+            padding: 16px;
+        }
+
+        .banner-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .ad-placeholder {
+            background-color: #5a3030;
+            border: 2px solid #8b0000;
+            border-radius: 8px;
+            padding: 20px;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffcccc;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            padding: 32px;
+            background-color: #4a2020;
+        }
+
+        .content-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 32px;
+        }
+
+        /* Video Section */
+        .video-section {
+            flex: 1;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+
+        @media (min-width: 768px) {
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .video-card {
+            background-color: #6b2c2c;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 2px solid #8b0000;
+        }
+
+        .video-wrapper {
+            aspect-ratio: 16/9;
+            background-color: #2a0a0a;
+        }
+
+        .video-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .video-content {
+            padding: 20px;
+        }
+
+        .download-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .download-btn {
+            flex: 1;
+            background-color: #8b0000;
+            color: white;
+            font-weight: bold;
+            padding: 16px;
+            border: none;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            background-color: #cc0000;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #6b2c2c;
+            border-top: 2px solid #8b0000;
+            padding: 24px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+            color: #ffcccc;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">📹</div>
+            <h1 class="site-title">Hub Videos</h1>
+        </div>
+    </header>
+
+    <!-- Top Banner Ad -->
+    <div class="top-banner">
+        <div class="banner-container">
+            <div class="ad-placeholder" id="banner-top">728x90 Banner Ad</div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="content-wrapper">
+            <!-- Video Section -->
+            <div class="video-section">
+                <!-- Video Grid -->
+                <div class="video-grid">
+                    <!-- Video 1 -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe src="https://drive.google.com/file/d/1KKU3IdWhB05v5DhWGA3lHU_9urdTpN9J/preview" allow="autoplay"></iframe>
+                        </div>
+                        <div class="video-content">
+                            <div class="download-buttons">
+                                <a href="https://bowlsharp.com/gmmkcwbb?key=7936823cb29318e05d794b3f8a7f682d" target="_blank" class="download-btn">Download Server 1</a>
+                                <a href="https://bowlsharp.com/gmmkcwbb?key=7936823cb29318e05d794b3f8a7f682d" target="_blank" class="download-btn">Download Server 2</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video 2 -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe src="https://drive.google.com/file/d/1RiUrXCpfqtg_8k2ohkP8JsE_EmsiTMNb/preview" allow="autoplay"></iframe>
+                        </div>
+                        <div class="video-content">
+                            <div class="download-buttons">
+                                <a href="https://bowlsharp.com/gmmkcwbb?key=7936823cb29318e05d794b3f8a7f682d" target="_blank" class="download-btn">Download Server 1</a>
+                                <a href="https://bowlsharp.com/gmmkcwbb?key=7936823cb29318e05d794b3f8a7f682d" target="_blank" class="download-btn">Download Server 2</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video 3 -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe src="https://drive.google.com/file/d/1J-UmYmvRiMXFgTuVDZIJsffOFQOssiub/preview" allow="autoplay"></iframe>
+                        </div>
+                        <div class="video-content">
+                            <div class="download-buttons">
+                                <a href="https://bowlsharp.com/gmmkcwbb?key=7936823cb29318e05d794b3f8a7f682d" target="_blank" class="download-btn">Download Server 1</a>
+                                <a href="https://bowlsharp.com/gmmkcwbb?key=7936823cb29318e05d794b3f8a7f682d" target="_blank" class="download-btn">Download Server 2</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video 4 -->
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe src="https://drive.google.com/file/d/1TcoYZbuGqNRkDXM4GaaAtIoiIH2EKMK1/preview" allow="autoplay"></iframe>
+                        </div>
+                        <div class="video-content">
+                            <div class="download-buttons">
+                                <a href="https://bowlsharp.com/gmmkcwbb?key=7936823cb29318e05d794b3f8a7f682d" target="_blank" class="download-btn">Download Server 1</a>
+                                <a href="https://bowlsharp.com/gmmkcwbb?key=7936823cb29318e05d794b3f8a7f682d" target="_blank" class="download-btn">Download Server 2</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2025 Hub Videos. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Ad Scripts -->
+    <script>
+        // Load 728x90 banner
+        var atOptions = {
+            'key' : '1bbe3ad459d51de623f538878c720443',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+    <script src="https://bowlsharp.com/1bbe3ad459d51de623f538878c720443/invoke.js"></script>
+
+    <!-- Social Bar -->
+    <script async="async" src="https://bowlsharp.com/65/c6/75/65c6759ba8e3a17cb49eec83ac49bffd.js"></script>
+
+    <!-- Popunder -->
+    <script async="async" src="https://bowlsharp.com/0b/4e/e7/0b4ee7930b89e308f275ffb3304131dc.js"></script>
+</body>
+</html>
